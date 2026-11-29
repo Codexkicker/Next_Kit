@@ -5,6 +5,8 @@
 > **[✈ Telegram 交流群](https://t.me/SZ_PAI)**
 > **[✈ Telegram 发布频道](https://t.me/PaiCNX)**
 > **[📺️ YouTube 频道](https://www.youtube.com/@PAI_CN)**
+> ### 代码虽然开源，二创代码请遵循开源协议注明原作者，不注明出处属于盗窃行为；
+> 
 
 ## 一、项目概览
 
